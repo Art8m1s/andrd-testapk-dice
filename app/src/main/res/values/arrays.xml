@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="dice_count_array">
+        <item>1 кость</item>
+        <item>2 кости</item>
+        <item>3 кости</item>
+        <item>4 кости</item>
+        <item>5 костей</item>
+        <item>6 костей</item>
+    </string-array>
+</resources>
